@@ -1,0 +1,4 @@
+node_modules/
+output/
+debug*.js
+debug*.png

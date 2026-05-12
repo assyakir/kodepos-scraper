@@ -1,0 +1,18 @@
+{
+  "name": "kodepos-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scrape.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "playwright": "^1.60.0",
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-adblocker": "^2.13.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-user-preferences": "^2.4.1",
+    "xlsx": "^0.18.5"
+  }
+}
